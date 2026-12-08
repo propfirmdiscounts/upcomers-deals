@@ -32,9 +32,9 @@ Upcomers has no standing discount code. Its offers are campaigns, and each campa
 
 ## Upcomers Deals History
 
-Total deals tracked: **18**
+Total deals tracked: **17**
 
-### 2026 (13 deals)
+### 2026 (12 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
@@ -50,7 +50,6 @@ Total deals tracked: **18**
 | 2026-02-19 | Upcomers: Vanguard Instant Funding Accounts Start at $99 | Only $99 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-vanguard-instant-funding-99/) |
 | 2026-01-22 | Upcomers: Up to 90% Off Entry Fee with Buy 1 Get 1 Free Entitlement | 90% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-new-year-deal-bogo/) |
 | 2026-01-13 | Upcomers: Challenge Pricing: 75% Off + Buy 1 Get 1 Free | 75% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-75-off-bogo-promotion/) |
-| 2026-01-05 | Upcomers: Christmas Sale: 85% OFF Entry Fee + BOGO Account | 85% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-sale-85-off-bogo-2/) |
 
 ### 2025 (5 deals)
 
