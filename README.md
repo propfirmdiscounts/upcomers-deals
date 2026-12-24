@@ -1,6 +1,6 @@
 # Upcomers Discount Code, Deals History & Dataset
 
-Upcomers has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Christmas CFD Up to 10% Cheaper".
+Upcomers has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Christmas 92% Off $50K, $200K, $2M".
 
 - Code: none — Upcomers runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
@@ -9,15 +9,15 @@ Upcomers has no standing discount code. Its offers are campaigns, each with its 
 - Firm page: [Upcomers Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/upcomers/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest Upcomers deal: Christmas CFD Up to 10% Cheaper
+## Latest Upcomers deal: Christmas 92% Off $50K, $200K, $2M
 
 - Published: 2026-12-22
 - Offer ends: Limited time
-- Offer: 10% off
+- Offer: 92% off
 - Event: Christmas
-- Scope: All Cfd Accounts On Trust Platform
+- Scope: $50K, $200K And $2M Accounts; Bogo Challenge And Instant; Free Reset First Challenge Order For New Traders
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Upcomers Deal Page](https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-cfd-up-to-10-cheaper-trust/)
+- Deal page: [Upcomers Deal Page](https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-92-off-50k-200k-2m/)
 
 ## Upcomers Discount Code & Deals History FAQ
 
@@ -27,19 +27,21 @@ Upcomers has no standing discount code. Its offers are campaigns, and each campa
 
 **How much is the current Upcomers deal?**
 
-**Christmas CFD Up to 10% Cheaper** — published 2026-12-22. Offer ends: Limited time. The offer is 10% off.
+**Christmas 92% Off $50K, $200K, $2M** — published 2026-12-22. Offer ends: Limited time. The offer is 92% off.
 
 ---
 
 ## Upcomers Deals History
 
-Total deals tracked: **18**
+Total deals tracked: **20**
 
-### 2026 (13 deals)
+### 2026 (15 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-22 | Upcomers: Christmas 92% Off $50K, $200K, $2M | 92% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-92-off-50k-200k-2m/) |
 | 2026-12-22 | Upcomers: Christmas CFD Up to 10% Cheaper | 10% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-christmas-cfd-up-to-10-cheaper-trust/) |
+| 2026-12-18 | Upcomers: Horizon $100K for $119.90, 5% Target | Only $119.90 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-horizon-futures-100k-119-90-5-target/) |
 | 2026-09-15 | Upcomers: Free Bonus Account on $50K+ Evaluations | Free Bonus Account | Ended | — | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-free-perps-account-promo/) |
 | 2026-09-03 | Upcomers: 90% Off Perpetuals Evaluation Cost | 90% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-90-off-perpetuals-launch/) |
 | 2026-05-14 | Upcomers: Spring Friday Up to 90% Off Challenge Fees Up To $1,500,000 | 90% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/upcomers/upcomers-spring-friday-promotion-90-off/) |
